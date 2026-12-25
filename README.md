@@ -14,6 +14,23 @@ Adquiere [Super Alloy Crush en Steam](https://store.steampowered.com/app/3092360
 
 > **Antes de empezar** · Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva superalloy-pc/saves/ para proteger tus partidas.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Super Alloy Crush PC.sh](src/Super%20Alloy%20Crush%20PC.sh)
+
+El port incluye la preparación de datos de Unity, la integración del mando virtual y las rutinas de audio y medición de FPS.
+
+- [native-graphics.sh](src/superalloy-pc/compat/native-graphics.sh)
+- [portcompat.sh](src/superalloy-pc/compat/portcompat.sh)
+- [port_clocks.py](src/superalloy-pc/port_clocks.py)
+- [preparar.py](src/superalloy-pc/preparar.py)
+- [SuperAlloyLocal.cs](src/superalloy-pc/source/SuperAlloyLocal.cs)
+- [superalloy_fps.c](src/superalloy-pc/source/superalloy_fps.c)
+- [superalloy_input.inc](src/superalloy-pc/source/superalloy_input.inc)
+- [portlibs.sh](src/superalloy-pc/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/super-alloy-crush-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Instalación
 
 1. Extrae super-alloy-crush-r36s.zip en ports/ de la microSD. Deja Super Alloy Crush PC.sh junto a superalloy-pc/.
